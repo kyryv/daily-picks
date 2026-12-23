@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-23",
+  "events": [
+    {
+      "title": "Example event",
+      "date": "2027-01-12",
+      "time": "17:00-18:00",
+      "place": "Prague 1",
+      "price": "Free",
+      "url": "https://example.com/event",
+      "note": "This extra field must make the check fail."
+    }
+  ]
+}

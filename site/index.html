@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Events in Prague for students and founders.">
+<meta name="theme-color" content="#ffd23c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191710" media="(prefers-color-scheme: dark)">
+<title>Daily picks</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <div class="top">
+    <div>
+      <h1>Daily picks</h1>
+      <p>Events in Prague for students and founders.</p>
+    </div>
+    <div class="update">
+      <p id="updated"></p>
+      <p id="old" hidden>This list may be old</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <noscript><p class="panel">This page needs JavaScript to show the events.</p></noscript>
+  <div id="controls" role="search" hidden>
+    <div class="field">
+      <label for="search">Search the events</label>
+      <input id="search" type="search" autocomplete="off" spellcheck="false">
+    </div>
+    <div id="filters" class="filters" role="group" aria-label="Show"></div>
+  </div>
+  <p id="count" role="status"></p>
+  <div id="list"></div>
+</main>
+
+<footer class="wrap">
+  <p>Check the date and the price on the source page.</p>
+</footer>
+</body>
+</html>

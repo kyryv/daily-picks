@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "title": "ICT&SM 4.0: digital youth work course, 12-20 February 2027",
@@ -8,6 +8,14 @@
       "place": "Hemmersheim, Germany",
       "price": "Free",
       "url": "https://www.salto-youth.net/tools/european-training-calendar/training/ict-sm-4-0-advancing-digital-youth-work-for-civic-engagement.15309/"
+    },
+    {
+      "title": "MindYourBusiness.AI: youth exchange about AI and business, 6-14 February 2027",
+      "date": "2027-01-05",
+      "time": "Apply by this date",
+      "place": "Luxembourg",
+      "price": "Not found on the page",
+      "url": "https://swipeeurope.org/call/yw-mindyourbusiness-ai/"
     },
     {
       "title": "Kakizome: Japanese New Year calligraphy",
@@ -24,6 +32,14 @@
       "place": "Locus Workspace, Slezská 45, Prague",
       "price": "80 CZK",
       "url": "https://locusworkspace.com/events/2027/01/11/open-book-club-meeting/"
+    },
+    {
+      "title": "NCAA Sports Scholarships",
+      "date": "2027-01-11",
+      "time": "16:00-17:00",
+      "place": "Organizer: American Center, Prague. Place not found on the page",
+      "price": "Free",
+      "url": "https://www.americkecentrum.cz/en/udalost/ncaa-sports-scholarships/"
     },
     {
       "title": "Coffee with American English",
@@ -66,6 +82,14 @@
       "url": "https://japan.cz/2026/11/03/novorocni-koncert-cjs-2027/"
     },
     {
+      "title": "SunnyHacks: online hackathon for students",
+      "date": "2027-01-25",
+      "time": "25 to 31 January, starts at 18:00 Prague time",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://sunnyhacks-jan-2027.devpost.com/"
+    },
+    {
       "title": "Conference: How to be a manager and stay human (in Czech)",
       "date": "2027-01-26",
       "time": "10:00-20:00",
@@ -96,6 +120,22 @@
       "place": "Final in Prague, 25 March 2027",
       "price": "Free",
       "url": "https://hipther.com/events/prague/ai-summit/startup-challenge"
+    },
+    {
+      "title": "Scaleup Night #10 of the Czech Tech Startup Club",
+      "date": "2027-02-18",
+      "time": "Not found on the page",
+      "place": "Prague, address not announced",
+      "price": "Not found on the page",
+      "url": "https://luma.com/czechtech-a7vd"
+    },
+    {
+      "title": "Exhibition: Roadside Photographs of America's Rural South",
+      "date": "2027-02-25",
+      "time": "Open until this date, Tuesday to Thursday",
+      "place": "American Center, Tržiště 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.americkecentrum.cz/en/udalost/roadside-photographs-of-americas-rural-south-2/"
     },
     {
       "title": "Nakopni Prahu: contest for a better Prague",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
     {
       "title": "ICT&SM 4.0: digital youth work course, 12-20 February 2027",
@@ -90,12 +90,28 @@
       "url": "https://sunnyhacks-jan-2027.devpost.com/"
     },
     {
+      "title": "Twilio Voice AI Hackathon: online contest for voice AI agents",
+      "date": "2027-01-25",
+      "time": "Apply by this date",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://twilio.devpost.com/"
+    },
+    {
       "title": "Conference: How to be a manager and stay human (in Czech)",
       "date": "2027-01-26",
       "time": "10:00-20:00",
       "place": "Prague University of Economics and Business, Prague 3",
       "price": "1,990 CZK",
       "url": "https://kalendar.vse.cz/event/show?date=8931&web=www.vse.cz"
+    },
+    {
+      "title": "Speed Demon II: online hackathon with AI coding agents",
+      "date": "2027-01-29",
+      "time": "29 January to 1 February, starts at 16:00 Prague time",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://dev.to/hackathon_raptors/a-free-online-hackathon-in-january-2027-where-ai-coding-agents-race-4nnl"
     },
     {
       "title": "Wired Up: make a bonsai from wire",
@@ -120,6 +136,14 @@
       "place": "Final in Prague, 25 March 2027",
       "price": "Free",
       "url": "https://hipther.com/events/prague/ai-summit/startup-challenge"
+    },
+    {
+      "title": "Two workshops for e-shop owners, part of Czech On-line Expo 2027",
+      "date": "2027-02-02",
+      "time": "10:00-13:00 and 14:00-17:00",
+      "place": "Perner Karlín, Prague",
+      "price": "1,590 CZK without VAT for each workshop",
+      "url": "https://ruslanskopal.cz/akce"
     },
     {
       "title": "Scaleup Night #10 of the Czech Tech Startup Club",
@@ -152,6 +176,14 @@
       "place": "Spojka Events, Pernerova 35, Prague 8",
       "price": "$42 until 31 December",
       "url": "https://luma.com/praguecrawl2027"
+    },
+    {
+      "title": "Rise and Shine: StartUp Day 2027, a conference for students (in Czech)",
+      "date": "2027-06-09",
+      "time": "10:00-18:00",
+      "place": "Mariánské náměstí 2, Prague",
+      "price": "Not found on the page",
+      "url": "https://www.riseandshine.cz/start-up-day-2027/"
     }
   ]
 }

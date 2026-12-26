@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "title": "ICT&SM 4.0: digital youth work course, 12-20 February 2027",
@@ -24,6 +24,14 @@
       "place": "Czech-Japanese Association, Na Můstku 8, Prague 1",
       "price": "350 CZK",
       "url": "https://japan.cz/2026/12/01/kakizome-2027/"
+    },
+    {
+      "title": "Hacugama: the first tea of the Japanese New Year (in Czech)",
+      "date": "2027-01-10",
+      "time": "13:00-15:00",
+      "place": "Wabunka classroom, Navrátilova 3, Prague 1",
+      "price": "910 CZK",
+      "url": "https://oazis.app/en/event/hacugama-prvni-caj-v-roce"
     },
     {
       "title": "Locus Book Club: Winterberg's Last Journey",
@@ -64,6 +72,14 @@
       "place": "Kostelec Castle, 35 km from Prague",
       "price": "Free for some universities",
       "url": "https://v4air.eu/apply/"
+    },
+    {
+      "title": "AI for Human Impact: online hackathon for high-school teams, 6-13 February 2027",
+      "date": "2027-01-16",
+      "time": "Apply by this date",
+      "place": "Online",
+      "price": "Not found on the page",
+      "url": "https://aicontest.info/contest/ai-for-human-impact-a-global-basis-hackathon/"
     },
     {
       "title": "STEM Out to the USA",
@@ -144,6 +160,14 @@
       "place": "Perner Karlín, Prague",
       "price": "1,590 CZK without VAT for each workshop",
       "url": "https://ruslanskopal.cz/akce"
+    },
+    {
+      "title": "Agentic Analytics meetup #3",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "place": "Prague, address after approval of the registration",
+      "price": "Not found on the page",
+      "url": "https://agenticanalytics.cz/"
     },
     {
       "title": "Scaleup Night #10 of the Czech Tech Startup Club",

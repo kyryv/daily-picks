@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
     {
       "title": "ICT&SM 4.0: digital youth work course, 12-20 February 2027",
@@ -16,6 +16,14 @@
       "place": "Luxembourg",
       "price": "Not found on the page",
       "url": "https://swipeeurope.org/call/yw-mindyourbusiness-ai/"
+    },
+    {
+      "title": "AICD Global Hackathon 2027: online contest for teams that build AI agents",
+      "date": "2027-01-05",
+      "time": "Apply by this date",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://explainx.ai/blog/ai-hackathons-2027-open-dates-how-to-enter"
     },
     {
       "title": "Kakizome: Japanese New Year calligraphy",
@@ -50,6 +58,14 @@
       "url": "https://www.americkecentrum.cz/en/udalost/ncaa-sports-scholarships/"
     },
     {
+      "title": "Cognizant Open Agentic Web Challenge: online contest for websites with AI agents",
+      "date": "2027-01-11",
+      "time": "Apply by this date",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://youthworkshub.org/34829"
+    },
+    {
       "title": "Coffee with American English",
       "date": "2027-01-12",
       "time": "17:00-18:00",
@@ -80,6 +96,14 @@
       "place": "Online",
       "price": "Not found on the page",
       "url": "https://aicontest.info/contest/ai-for-human-impact-a-global-basis-hackathon/"
+    },
+    {
+      "title": "Wired Up: make a bonsai from wire",
+      "date": "2027-01-16",
+      "time": "Not found on the page",
+      "place": "Organizer: Czech-Japanese Association. Place not found on the page",
+      "price": "Not found on the page",
+      "url": "https://japan.cz/category/r_kurzy/"
     },
     {
       "title": "STEM Out to the USA",
@@ -170,6 +194,14 @@
       "url": "https://agenticanalytics.cz/"
     },
     {
+      "title": "Eiga-sai 2027: festival of Japanese film and culture",
+      "date": "2027-02-15",
+      "time": "15 to 21 February",
+      "place": "Kino Lucerna, Prague",
+      "price": "Not found on the page",
+      "url": "https://eigasai.cz/cs/udalost/pripravovane-akce-7C5AOz"
+    },
+    {
       "title": "Scaleup Night #10 of the Czech Tech Startup Club",
       "date": "2027-02-18",
       "time": "Not found on the page",
@@ -184,6 +216,14 @@
       "place": "American Center, Tržiště 13, Prague 1",
       "price": "Free",
       "url": "https://www.americkecentrum.cz/en/udalost/roadside-photographs-of-americas-rural-south-2/"
+    },
+    {
+      "title": "Hack-Nation Global AI Hackathon, Stockholm event",
+      "date": "2027-02-27",
+      "time": "27 to 28 February",
+      "place": "Huddinge, Sweden",
+      "price": "No fee on the page",
+      "url": "https://explainx.ai/blog/ai-hackathons-2027-open-dates-how-to-enter"
     },
     {
       "title": "Nakopni Prahu: contest for a better Prague",
@@ -208,6 +248,14 @@
       "place": "Mariánské náměstí 2, Prague",
       "price": "Not found on the page",
       "url": "https://www.riseandshine.cz/start-up-day-2027/"
+    },
+    {
+      "title": "Czech Startup Week 2027",
+      "date": "2027-10-18",
+      "time": "18 to 22 October",
+      "place": "Different places in Prague",
+      "price": "Not found on the page",
+      "url": "https://hub.causo.ai/events/czech-startup-week"
     }
   ]
 }

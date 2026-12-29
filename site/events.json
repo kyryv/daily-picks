@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "title": "ICT&SM 4.0: digital youth work course, 12-20 February 2027",
@@ -24,6 +24,14 @@
       "place": "Online",
       "price": "Free",
       "url": "https://explainx.ai/blog/ai-hackathons-2027-open-dates-how-to-enter"
+    },
+    {
+      "title": "Callin.io Hackathon: build an AI phone agent online, 8-10 January 2027",
+      "date": "2027-01-07",
+      "time": "Apply by this date",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://callin.io/hackathon"
     },
     {
       "title": "Kakizome: Japanese New Year calligraphy",
@@ -88,6 +96,14 @@
       "place": "Kostelec Castle, 35 km from Prague",
       "price": "Free for some universities",
       "url": "https://v4air.eu/apply/"
+    },
+    {
+      "title": "Frontier Security Hackathon 2027: online hackathon about AI agents and security",
+      "date": "2027-01-15",
+      "time": "15 to 17 January, starts at 18:00 Prague time",
+      "place": "Online",
+      "price": "Not found on the page",
+      "url": "https://luma.com/jdrcdows"
     },
     {
       "title": "AI for Human Impact: online hackathon for high-school teams, 6-13 February 2027",
@@ -218,6 +234,14 @@
       "url": "https://luma.com/czechtech-a7vd"
     },
     {
+      "title": "Impactful Communication: course for people who work with young people (in English)",
+      "date": "2027-02-18",
+      "time": "18 to 25 February",
+      "place": "Ommen, Netherlands",
+      "price": "€30, taken from the travel money",
+      "url": "https://erasmuser.com/projects/impactful-communication/"
+    },
+    {
       "title": "Exhibition: Roadside Photographs of America's Rural South",
       "date": "2027-02-25",
       "time": "Open until this date, Tuesday to Thursday",
@@ -248,6 +272,14 @@
       "place": "Prague",
       "price": "Not found on the page",
       "url": "https://www.nakopniprahu.cz/"
+    },
+    {
+      "title": "AimtecHackathon: build technology that helps people with disabilities",
+      "date": "2027-03-19",
+      "time": "19 to 21 March, registration opens in January",
+      "place": "Moving Station, Plzeň",
+      "price": "Not found on the page",
+      "url": "https://aimtechackathon.cz/"
     },
     {
       "title": "Prague Crawl 2027: how AI agents use the web",

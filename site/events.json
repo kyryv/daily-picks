@@ -1,13 +1,29 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
-      "title": "ICT&SM 4.0: digital youth work course, 12-20 February 2027",
-      "date": "2026-12-29",
-      "time": "Apply by this date",
-      "place": "Hemmersheim, Germany",
+      "title": "National Gallery Prague: free entry to the permanent collections",
+      "date": "2027-01-03",
+      "time": "Not found on the page",
+      "place": "Trade Fair Palace, Convent of St Agnes and three more palaces, Prague",
       "price": "Free",
-      "url": "https://www.salto-youth.net/tools/european-training-calendar/training/ict-sm-4-0-advancing-digital-youth-work-for-civic-engagement.15309/"
+      "url": "https://protisedi.cz/free-things-to-do-in-prague-in-january-2027/"
+    },
+    {
+      "title": "Charter 77 Through the Eyes of Foreign Journalists and Commentators",
+      "date": "2027-01-04",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2894/charter-77-through-the-eyes-of-foreign-journalists-and-commentators"
+    },
+    {
+      "title": "A Calmer Monday: plan your week with AI (in English)",
+      "date": "2027-01-04",
+      "time": "17:00-17:45, Prague time",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://createwith.com/event/london-a-calmer-monday-plan-your-week-with-ai-live-online-jan-2027"
     },
     {
       "title": "MindYourBusiness.AI: youth exchange about AI and business, 6-14 February 2027",
@@ -26,12 +42,36 @@
       "url": "https://explainx.ai/blog/ai-hackathons-2027-open-dates-how-to-enter"
     },
     {
+      "title": "Silent Reading: texts by Václav Havel, then a discussion",
+      "date": "2027-01-05",
+      "time": "17:00-18:30",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2899/silent-reading"
+    },
+    {
+      "title": "New Year, New Skill: learn to use Claude for work (in English)",
+      "date": "2027-01-06",
+      "time": "18:00-18:45, Prague time",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://createwith.com/event/new-year-new-skill-learn-to-use-claude-for-work-live-online-jan-2027"
+    },
+    {
       "title": "Callin.io Hackathon: build an AI phone agent online, 8-10 January 2027",
       "date": "2027-01-07",
       "time": "Apply by this date",
       "place": "Online",
       "price": "Free",
       "url": "https://callin.io/hackathon"
+    },
+    {
+      "title": "Israel from a Czech Perspective: discussion",
+      "date": "2027-01-07",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2895/israel-from-a-czech-perspective"
     },
     {
       "title": "Kakizome: Japanese New Year calligraphy",
@@ -74,6 +114,14 @@
       "url": "https://youthworkshub.org/34829"
     },
     {
+      "title": "AI for Smart Humans: a talk with Martin Poliačik (in English)",
+      "date": "2027-01-11",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2900/martin-poliacik-ai-for-smart-humans"
+    },
+    {
       "title": "Coffee with American English",
       "date": "2027-01-12",
       "time": "17:00-18:00",
@@ -82,12 +130,36 @@
       "url": "https://www.americkecentrum.cz/en/udalost/coffee-with-american-english-55/"
     },
     {
+      "title": "Socrates Club: Tomáš Sedláček about the spirit of Europe",
+      "date": "2027-01-12",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2901/what-s-on-my-heart-socrates-club"
+    },
+    {
       "title": "Business Talks: Sports Diplomacy (in Czech)",
       "date": "2027-01-14",
       "time": "18:00-19:30",
       "place": "American Center, Prague 1",
       "price": "Free",
       "url": "https://www.americkecentrum.cz/en/udalost/business-talks-sports-diplomacy/"
+    },
+    {
+      "title": "Concert of students from the Horikawa Music High School in Kyoto",
+      "date": "2027-01-14",
+      "time": "14:00",
+      "place": "St Nicholas Church, Old Town Square, Prague 1",
+      "price": "Free",
+      "url": "https://protisedi.cz/free-things-to-do-in-prague-in-january-2027/"
+    },
+    {
+      "title": "A Trap for Putin's Propagandists: talk with journalists",
+      "date": "2027-01-14",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2902/kristina-cirokova-lukas-valasek-and-bohumil-kartous-a-trap-for-putin-s-propagandists-or-how-journalists-exposed-rybar-in-prague"
     },
     {
       "title": "V4AIR: meetup for students who use AI, 28-30 April 2027",
@@ -122,12 +194,28 @@
       "url": "https://japan.cz/category/r_kurzy/"
     },
     {
+      "title": "Exhibition: Design for Václav Havel",
+      "date": "2027-01-17",
+      "time": "Open until this date, 10:00-18:00",
+      "place": "Prague Castle Riding School",
+      "price": "Free",
+      "url": "https://protisedi.cz/free-things-to-do-in-prague-in-january-2027/"
+    },
+    {
       "title": "STEM Out to the USA",
       "date": "2027-01-21",
       "time": "19:00-20:00",
       "place": "Online, Facebook Live",
       "price": "Free",
       "url": "https://www.americkecentrum.cz/en/udalost/stem-out-to-the-usa/"
+    },
+    {
+      "title": "Kamome Shokudō: Japanese film with English subtitles",
+      "date": "2027-01-21",
+      "time": "18:00",
+      "place": "Japanese Information and Cultural Centre, Hellichova 1, Prague 1",
+      "price": "Free",
+      "url": "https://protisedi.cz/free-things-to-do-in-prague-in-january-2027/"
     },
     {
       "title": "New Year concert of the Czech-Japanese Association",
@@ -162,12 +250,44 @@
       "url": "https://opportunitylab.net/developerweek-2027-hackathon/"
     },
     {
+      "title": "Free Academy: About Charter 77",
+      "date": "2027-01-25",
+      "time": "19:00-21:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2905/free-academy-about-charter-77"
+    },
+    {
       "title": "Conference: How to be a manager and stay human (in Czech)",
       "date": "2027-01-26",
       "time": "10:00-20:00",
       "place": "Prague University of Economics and Business, Prague 3",
       "price": "1,990 CZK",
       "url": "https://kalendar.vse.cz/event/show?date=8931&web=www.vse.cz"
+    },
+    {
+      "title": "Charter 77 and the Helsinki Process",
+      "date": "2027-01-26",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2896/charter-77-and-the-helsinki-process"
+    },
+    {
+      "title": "What Next With Water? What Next Without Water?",
+      "date": "2027-01-27",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2897/what-next-with-water-what-next-without-water"
+    },
+    {
+      "title": "The French King at Prague Castle",
+      "date": "2027-01-28",
+      "time": "18:00-20:00",
+      "place": "1st Presidential Library, Ostrovní 13, Prague 1",
+      "price": "Free",
+      "url": "https://www.1prezidentska.cz/en/index/calendar/2898/the-french-king-at-prague-castle"
     },
     {
       "title": "Speed Demon II: online hackathon with AI coding agents",
@@ -240,6 +360,14 @@
       "place": "Ommen, Netherlands",
       "price": "€30, taken from the travel money",
       "url": "https://erasmuser.com/projects/impactful-communication/"
+    },
+    {
+      "title": "AI Vibecoding Hackathon 2027: online contest to build an app with AI tools",
+      "date": "2027-02-21",
+      "time": "21 to 25 February, send the app before 19:29 on 24 February, Prague time",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://endangered.dev/hackathon-AI-vibecoding-2027-Online"
     },
     {
       "title": "Exhibition: Roadside Photographs of America's Rural South",

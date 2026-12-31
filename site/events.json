@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
     {
       "title": "National Gallery Prague: free entry to the permanent collections",
@@ -56,6 +56,14 @@
       "place": "Online",
       "price": "Free",
       "url": "https://createwith.com/event/new-year-new-skill-learn-to-use-claude-for-work-live-online-jan-2027"
+    },
+    {
+      "title": "Become an AI Builder in 2027: webinar about the ODSC AI Accelerator (in English)",
+      "date": "2027-01-06",
+      "time": "19:00, Prague time",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://createwith.com/event/become-an-ai-builder-in-2027-inside-the-odsc-ai-accelerator-jan-2027"
     },
     {
       "title": "Callin.io Hackathon: build an AI phone agent online, 8-10 January 2027",
@@ -120,6 +128,14 @@
       "place": "1st Presidential Library, Ostrovní 13, Prague 1",
       "price": "Free",
       "url": "https://www.1prezidentska.cz/en/index/calendar/2900/martin-poliacik-ai-for-smart-humans"
+    },
+    {
+      "title": "First Session: use Claude Code safely and build a small project, for beginners",
+      "date": "2027-01-11",
+      "time": "18:00-19:30, Prague time",
+      "place": "Online",
+      "price": "Not found on the page",
+      "url": "https://createwith.com/event/first-session-set-it-up-safely-and-build-your-first-real-thi-jan-2027"
     },
     {
       "title": "Coffee with American English",
@@ -216,6 +232,14 @@
       "place": "Japanese Information and Cultural Centre, Hellichova 1, Prague 1",
       "price": "Free",
       "url": "https://protisedi.cz/free-things-to-do-in-prague-in-january-2027/"
+    },
+    {
+      "title": "Prompt to Production: AI Builders Conference London 2027",
+      "date": "2027-01-21",
+      "time": "16:00-20:00, London time",
+      "place": "Covent Garden, London",
+      "price": "Free",
+      "url": "https://createwith.com/event/london-prompt-to-production-ai-builders-conference-london-2027-jan-2027"
     },
     {
       "title": "New Year concert of the Czech-Japanese Association",

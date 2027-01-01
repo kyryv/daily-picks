@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "title": "National Gallery Prague: free entry to the permanent collections",
@@ -152,6 +152,14 @@
       "place": "1st Presidential Library, Ostrovní 13, Prague 1",
       "price": "Free",
       "url": "https://www.1prezidentska.cz/en/index/calendar/2901/what-s-on-my-heart-socrates-club"
+    },
+    {
+      "title": "PROTO ROBOT #2: how robotics startups get funded",
+      "date": "2027-01-12",
+      "time": "17:30-21:00",
+      "place": "Pernerova 635/57, Prague 8",
+      "price": "Free",
+      "url": "https://foundercal.com/events/proto-robot-2-prague-how-robotics-startups-get-funded-ESi9CB0kzffMx2B"
     },
     {
       "title": "Business Talks: Sports Diplomacy (in Czech)",
@@ -362,6 +370,14 @@
       "url": "https://agenticanalytics.cz/"
     },
     {
+      "title": "MLH Global Hack Week: Agents, an online week about AI agents",
+      "date": "2027-02-05",
+      "time": "5 to 11 February",
+      "place": "Online",
+      "price": "Free",
+      "url": "https://hack123.henryht.sh/en/h/mlh-ghw-agents-2027"
+    },
+    {
       "title": "Eiga-sai 2027: festival of Japanese film and culture",
       "date": "2027-02-15",
       "time": "15 to 21 February",
@@ -410,6 +426,14 @@
       "url": "https://explainx.ai/blog/ai-hackathons-2027-open-dates-how-to-enter"
     },
     {
+      "title": "Microsoft Imagine Cup 2027: contest for registered young startups",
+      "date": "2027-02-28",
+      "time": "Apply by this date",
+      "place": "Online",
+      "price": "Not found on the page",
+      "url": "https://hack123.henryht.sh/en/h/microsoft-imagine-cup-2027"
+    },
+    {
       "title": "How Green Is Your Game?: youth exchange about the environment",
       "date": "2027-03-01",
       "time": "1 to 9 March",
@@ -438,7 +462,7 @@
       "date": "2027-05-13",
       "time": "10:00-17:00",
       "place": "Spojka Events, Pernerova 35, Prague 8",
-      "price": "$42 until 31 December",
+      "price": "25% discount until 31 January, price not found on the page",
       "url": "https://luma.com/praguecrawl2027"
     },
     {
